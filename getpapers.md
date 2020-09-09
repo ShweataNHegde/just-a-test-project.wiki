@@ -47,7 +47,7 @@ Eg. Run the following syntax on the command prompt
 getpapers -q viral epidemics -n
 ```
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8cc0ed37-182b-4eb4-9144-64d70b1f2da5/first_search_run(non_executable).png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8cc0ed37-182b-4eb4-9144-64d70b1f2da5/first_search_run(non_executable).png)
+![](https://user-images.githubusercontent.com/70576776/92619489-3213ab00-f2df-11ea-9f7e-93fc2229a40d.PNG)
 
 image 2: first non-executable run
 
