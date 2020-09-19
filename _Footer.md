@@ -1,0 +1,1 @@
+What is footer anyway? How does it work?
