@@ -1,1 +1,1 @@
-What is footer anyway? How does it work?
+Okay. So the footer gets displayed on the Github wiki pages of the repository. 
