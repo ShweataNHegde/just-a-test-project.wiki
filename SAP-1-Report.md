@@ -26,7 +26,7 @@
 5. Academic Activities
     - A day's activity
     - Academic Planner
-    - Class Timetable
+    - Class Timetable: Salient Features! Stuff like subjects, time duration, activities and so on
     - Teacher's Timetable
  6. Assessment
     - Test Schedule
